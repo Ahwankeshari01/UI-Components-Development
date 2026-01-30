@@ -1,0 +1,120 @@
+/* GradientTitle.css */
+.gradient-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+  
+  .main-title {
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    color: #1a202c;
+  }
+  
+  .gradient-text {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .gradient-word {
+    display: inline-block;
+    font-size: 5rem;
+    font-weight: 800;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: colorShift 8s infinite;
+  }
+  
+  .gradient-word:nth-child(1) {
+    background-image: linear-gradient(45deg, #ff00ff, #ff69b4);
+  }
+  
+  .gradient-word:nth-child(2) {
+    background-image: linear-gradient(45deg, #ff69b4, #8a2be2);
+  }
+  
+  .gradient-word:nth-child(3) {
+    background-image: linear-gradient(45deg, #4169e1, #00bfff);
+  }
+  
+  .gradient-word:nth-child(4) {
+    background-image: linear-gradient(45deg, #00bfff, #00ffff);
+  }
+  
+  .description {
+    font-size: 1.25rem;
+    color: #4a5568;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+  
+  .class-names {
+    font-size: 1.25rem;
+    color: #4a5568;
+    margin-bottom: 2rem;
+  }
+  
+  .link {
+    color: #4a5568;
+    text-decoration: underline;
+    margin: 0 0.3rem;
+    transition: color 0.3s ease;
+  }
+  
+  .link:hover {
+    color: #2d3748;
+  }
+  
+  .highlight-text {
+    font-size: 1.25rem;
+    color: #00cc88;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+  
+  .cta-button {
+    background-color: #5800FF;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .cta-button:hover {
+    background-color: #4600cc;
+  }
+  
+  @keyframes colorShift {
+    0%, 100% {
+      filter: hue-rotate(0deg);
+    }
+    50% {
+      filter: hue-rotate(30deg);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .main-title {
+      font-size: 2.5rem;
+    }
+    
+    .gradient-word {
+      font-size: 2.5rem;
+    }
+    
+    .description,
+    .class-names,
+    .highlight-text {
+      font-size: 1rem;
+    }
+  }

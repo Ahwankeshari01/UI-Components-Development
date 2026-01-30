@@ -1,0 +1,150 @@
+/* ComponentLibrary.css */
+.component-library {
+    padding: 2rem;
+    background-color: #f5f5f7;
+    min-height: 100vh;
+  }
+  
+  .library-header {
+    margin-bottom: 2rem;
+  }
+  
+  .library-header h1 {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .component-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .component-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .component-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .preview-box {
+    background: #f8f9fa;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  
+  .component-info {
+    padding: 1rem;
+  }
+  
+  .component-info h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .component-info p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #666;
+    line-height: 1.5;
+  }
+  
+  /* Preview styles for each component */
+  .accordion-preview {
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .accordion-line {
+    height: 8px;
+    background: #ddd;
+    margin: 8px 0;
+    border-radius: 4px;
+  }
+  
+  .alert-preview {
+    width: 100%;
+    max-width: 200px;
+    padding: 1rem;
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .alert-line {
+    height: 8px;
+    background: #ddd;
+    border-radius: 4px;
+  }
+  
+  .artboard-preview {
+    width: 100px;
+    height: 140px;
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .avatar-preview {
+    width: 48px;
+    height: 48px;
+    background: #ddd;
+    border-radius: 50%;
+  }
+  
+  .badge-preview {
+    width: 40px;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+  }
+  
+  .bottom-nav-preview {
+    width: 200px;
+    height: 56px;
+    background: white;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .nav-item {
+    width: 24px;
+    height: 24px;
+    background: #ddd;
+    border-radius: 4px;
+  }
+  
+  .breadcrumbs-preview {
+    width: 200px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .breadcrumb-line {
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 4px;
+  }
+  
+  .button-preview {
+    width: 80px;
+    height: 32px;
+    background: #ddd;
+    border-radius: 4px;
+  }

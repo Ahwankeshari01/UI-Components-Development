@@ -1,0 +1,247 @@
+ /* src/components/ComponentLibrary/Components/Accordion/Accordion.css */
+.accordion-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  .accordion-header {
+    margin-bottom: 30px;
+  }
+  
+  .accordion-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .description {
+    color: #666;
+    margin-bottom: 20px;
+  }
+  
+  .links {
+    margin-top: 15px;
+  }
+  
+  .links a {
+    text-decoration: none;
+    color: #666;
+    margin-right: 20px;
+    font-size: 14px;
+  }
+  
+  .links a:hover {
+    color: #000;
+  }
+  
+  .tabs {
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+  }
+  
+  .tabs button {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+    position: relative;
+  }
+  
+  .tabs button.active {
+    color: #000;
+  }
+  
+  .tabs button.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #000;
+  }
+  
+  .content-area {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+  }
+  
+  .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .style-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .style-selector select {
+    padding: 8px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    background: #fff;
+  }
+  
+  .copy-button {
+    padding: 8px 16px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .copy-button:hover {
+    opacity: 0.9;
+  }
+  
+  .code-preview {
+    background: #1e1e1e;
+    border-radius: 6px;
+    padding: 20px;
+    overflow-x: auto;
+  }
+  
+  .code-preview pre {
+    margin: 0;
+  }
+  
+  .code-preview code {
+    color: #fff;
+    font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  .accordion-demo {
+    margin-top: 20px;
+  }
+  
+  .accordion-item {
+    border-bottom: 1px solid #eee;
+  }
+  
+  .accordion-trigger {
+    width: 100%;
+    text-align: left;
+    padding: 15px 0;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .accordion-trigger:hover {
+    color: #666;
+  }
+  
+  .arrow {
+    font-size: 10px;
+    transition: transform 0.2s ease;
+  }
+  
+  .arrow.open {
+    transform: rotate(180deg);
+  }
+  
+  .accordion-content {
+    padding: 15px 0;
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 600px) {
+    .accordion-container {
+      padding: 10px;
+    }
+    
+    .toolbar {
+      flex-direction: column;
+      gap: 10px;
+      align-items: stretch;
+    }
+  }
+  /* Add these new styles to your existing Accordion.css */
+
+.section-title {
+    font-size: 24px;
+    margin: 30px 0 20px;
+    font-weight: 500;
+  }
+  
+  .usage-section {
+    margin-bottom: 40px;
+  }
+  
+  .code-block {
+    background: #1e1e1e;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  
+  .code-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: #2d2d2d;
+    border-bottom: 1px solid #3d3d3d;
+  }
+  
+  .code-header span {
+    color: #fff;
+    font-size: 14px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  .copy-button.small {
+    padding: 4px 8px;
+    font-size: 12px;
+    background: #404040;
+  }
+  
+  .copy-button.small:hover {
+    background: #505050;
+  }
+  
+  .code-block pre {
+    margin: 0;
+    padding: 16px;
+  }
+  
+  .code-block code {
+    color: #fff;
+    font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  /* Syntax highlighting colors */
+  .language-jsx {
+    color: #9cdcfe;
+  }
+  
+  .language-jsx .keyword {
+    color: #c586c0;
+  }
+  
+  .language-jsx .string {
+    color: #ce9178;
+  }
+  
+  .language-jsx .component {
+    color: #4ec9b0;
+  }
